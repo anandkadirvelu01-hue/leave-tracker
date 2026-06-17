@@ -1,0 +1,6 @@
+ID,employeeId,employeeName,leaveType,startDate,endDate,days,reason,status,managerNote
+E1A2B3C4-0001-0001-0001-000000000001,E001,Anand K,Annual,2025-08-01,2025-08-05,5,Family vacation,Approved,Approved. Enjoy your vacation!
+E1A2B3C4-0001-0001-0001-000000000002,E002,Priya S,Sick,2025-07-10,2025-07-11,2,Fever and rest,Approved,Get well soon!
+E1A2B3C4-0001-0001-0001-000000000003,E003,Ravi M,Casual,2025-07-20,2025-07-20,1,Personal errand,Open,
+E1A2B3C4-0001-0001-0001-000000000004,E004,Deepa R,Annual,2025-09-01,2025-09-10,10,Europe trip,Open,
+E1A2B3C4-0001-0001-0001-000000000005,E005,Karthik B,Sick,2025-07-15,2025-07-16,2,Medical appointment,Rejected,Insufficient notice given
